@@ -1,14 +1,14 @@
-##  Integrantes del equipo
+## Team Members
 
-| Nombre completo                            | Rol                         |
-|--------------------------------------------|-----------------------------|
-| **Juan David Ortiz Moncada**               | Product Owner               |
-| **Alex Vargas Atehortua**                  | Scrum Master                |
-| **Erick Eduardo Guerrero Roca**            | Designer                    |
-| **Mateo Sepúlveda Escobar**                | Developer                   |
-| **Cristian Camilo Cabarcas López**         | Developer                   |
+| Full Name                                   | Role                         |
+|---------------------------------------------|------------------------------|
+| **Juan David Ortiz Moncada**                | Product Owner                |
+| **Alex Vargas Atehortua**                   | Scrum Master                 |
+| **Erick Eduardo Guerrero Roca**             | Designer                     |
+| **Mateo Sepúlveda Escobar**                 | Developer                    |
+| **Cristian Camilo Cabarcas López**          | Developer                    |
 
-## Índice
+## Table of Contents
 1. [Introduction](./Introduction)
 2. [References](./References)
 3. [Specific Requirements](./Specific-Requirements)
