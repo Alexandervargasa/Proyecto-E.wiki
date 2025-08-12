@@ -40,9 +40,9 @@ Cada miembro responde:
 - Are there any obstacles?
 
 ## Retrospectivas
-- **Continue doing:** Buenas prácticas a mantener.
-- **Start doing:** Nuevas acciones para mejorar.
-- **Stop doing:** Prácticas a eliminar.
+- **Continue doing:** 
+- **Start doing:** 
+- **Stop doing:** 
 
 ## Tareas de clase
-Se documentarán y añadirán a la Wiki con fecha y autor.
+
