@@ -1,24 +1,24 @@
 # Introduction
 
-## 1.1 Product perspective
-La plataforma es una página web diseñada para centralizar y promover los productos elaborados por emprendedores de EAFIT. Se integrará como un canal de comercio electrónico especializado en productos locales, ofreciendo funcionalidades de categorización, recompensas y herramientas para incentivar la compra y venta. Está pensada para complementar iniciativas universitarias de apoyo al emprendimiento.
+## 1.1 Product Perspective
+The platform is a website designed to centralize and promote products made by EAFIT entrepreneurs. It will be integrated as an e-commerce channel specialized in local products, offering features such as categorization, rewards, and tools to encourage buying and selling. It is intended to complement university initiatives that support entrepreneurship.
 
-## 1.2 Product functions
-- Registro y autenticación de usuarios (compradores y vendedores).
-- Publicación y categorización de productos.
-- Sistema de recompensas (puntos o descuentos por compras).
-- Búsqueda y filtrado por categorías o precio.
-- Perfil de vendedor con historial de ventas.
-- Pasarela de pagos segura.
-- Sección de productos destacados y ofertas.
+## 1.2 Product Functions
+- User registration and authentication (buyers and sellers).
+- Product publishing and categorization.
+- Rewards system (points or discounts for purchases).
+- Search and filtering by category or price.
+- Seller profile with sales history.
+- Secure payment gateway.
+- Featured products and offers section.
 
-## 1.3 User characteristics
-- **Emprendedores:** requieren una forma sencilla de publicar productos, gestionar ventas y recibir pagos.
-- **Compradores:** buscan variedad de productos, facilidad de búsqueda y recompensas por sus compras.
-- **Administradores:** controlan la plataforma, verifican productos y gestionan el sistema de recompensas.
+## 1.3 User Characteristics
+- **Entrepreneurs:** Require an easy way to publish products, manage sales, and receive payments.
+- **Buyers:** Seek a variety of products, ease of search, and rewards for their purchases.
+- **Administrators:** Control the platform, verify products, and manage the rewards system.
 
 ## 1.4 Limitations
-- Solo disponible inicialmente para estudiantes, egresados y profesores de EAFIT.
-- Inicialmente página web y luego app móvil.
-- Los pagos se hacen contra entrega, pago en línea o reserva.
-- Máximo 15 productos en los post de la página.
+- Initially available only for EAFIT students, alumni, and professors.
+- Initially launched as a website, later as a mobile app.
+- Payments can be made upon delivery, online, or via reservation.
+- Maximum of 15 products per post on the page.
