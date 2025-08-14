@@ -1,13 +1,13 @@
 # References
 
-1. EAFIT Universidad. (2025). *Políticas y lineamientos para el emprendimiento*. Recuperado de: https://www.eafit.edu.co
-2. Ley 1581 de 2012 – *Ley de Protección de Datos Personales* (Colombia). Congreso de la República.
-3. Django Software Foundation. (2025). *Django Documentation*. Recuperado de: https://docs.djangoproject.com/
-4. GitHub. (2025). *Documentación oficial*. Recuperado de: https://docs.github.com/
-5. Bootstrap. (2025). *Guía de diseño responsive*. Recuperado de: https://getbootstrap.com/
-6. Encuesta interna a emprendedores y estudiantes de EAFIT (2025). *Preferencias sobre compra y venta en línea y uso de recompensas*.
-7. Formulario web de registro de productos (nombre, categoría, descripción, precio, fotos).
-8. Datos requeridos para registro de usuario emprendedor (nombre, correo, teléfono, tipo de emprendimiento).
-9. Sistema de recompensas con códigos de canje alfanuméricos.
-10. ISO/IEC/IEEE 29148:2018. *Systems and software engineering — Life cycle processes — Requirements engineering*.
-11. *La página web de Appu.store es similar a lo que queremos hacer, pero la nuestra tiene otros enfoques más locales y está enfocada en nuestra comunidad.* https://appu.store/
+1. EAFIT University. (2025). *Policies and Guidelines for Entrepreneurship*. Retrieved from: https://www.eafit.edu.co  
+2. Law 1581 of 2012 – *Personal Data Protection Law* (Colombia). Congress of the Republic.  
+3. Django Software Foundation. (2025). *Django Documentation*. Retrieved from: https://docs.djangoproject.com/  
+4. GitHub. (2025). *Official Documentation*. Retrieved from: https://docs.github.com/  
+5. Bootstrap. (2025). *Responsive Design Guide*. Retrieved from: https://getbootstrap.com/  
+6. Internal survey of entrepreneurs and EAFIT students (2025). *Preferences on online buying and selling and reward system usage*.  
+7. Web-based product registration form (name, category, description, price, photos).  
+8. Required data for entrepreneur user registration (name, email, phone number, type of business).  
+9. Reward system with alphanumeric redemption codes.  
+10. ISO/IEC/IEEE 29148:2018. *Systems and software engineering — Life cycle processes — Requirements engineering*.  
+11. *The Appu.store website is similar to what we want to create, but ours has a more local approach and is focused on our community.* https://appu.store/  
