@@ -10,4 +10,4 @@
 8. Datos requeridos para registro de usuario emprendedor (nombre, correo, teléfono, tipo de emprendimiento).
 9. Sistema de recompensas con códigos de canje alfanuméricos.
 10. ISO/IEC/IEEE 29148:2018. *Systems and software engineering — Life cycle processes — Requirements engineering*.
-La página web de Appu.store es similar a lo que queremos hacer, pero la nuestra tiene otros enfoques más locales y está enfocada en nuestra comunidad. https://appu.store/
+11. *La página web de Appu.store es similar a lo que queremos hacer, pero la nuestra tiene otros enfoques más locales y está enfocada en nuestra comunidad.* https://appu.store/
