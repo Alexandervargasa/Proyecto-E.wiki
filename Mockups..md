@@ -15,9 +15,9 @@ Incluye botones para iniciar sesión, registrarse y recuperar contraseña.
 
 ---
 
-## 2. Dashboard
+## 2. Pagina Principal
 
-<img width="899" height="931" alt="Dashboard" src="https://github.com/user-attachments/assets/5ebb177b-eab8-4620-b2ce-4128b8038753" />
+<img width="895" height="928" alt="Screenshot 2025-09-08 151753" src="https://github.com/user-attachments/assets/66e25122-8b89-4cbe-91ca-8b711e85716d" />
 
 **Descripción:**  
 Panel principal que muestra un resumen general del sistema y accesos rápidos a las funcionalidades principales.
