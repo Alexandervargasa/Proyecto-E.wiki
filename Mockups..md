@@ -7,7 +7,7 @@ Cada mockup refleja una parte clave de la solución.
 
 ## 1. Login
 
-<img width="895" height="928" alt="Login" src="https://github.com/user-attachments/assets/03f23c91-596f-46c6-bd56-9c2fadf2eba9" />
+<img width="899" height="915" alt="Screenshot 2025-09-08 152330" src="https://github.com/user-attachments/assets/de6977c9-308c-474d-86d4-25ea953ede73" />" 
 
 **Descripción:**  
 Pantalla de inicio de sesión con campos de usuario y contraseña.  
