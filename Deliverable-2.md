@@ -16,11 +16,12 @@ The diagram represents the distributed architecture of the application:
 ## Component Diagram
 Details the software architecture by showing how components are organized and interact within the system.
 <img width="1183" height="495" alt="image" src="https://github.com/user-attachments/assets/8f6fdc97-0a18-4422-8fb3-6e0dd5d9e2fd" />
-
+The diagram reflects a modular architecture, where the mobile app acts as the main client, the Django backend organizes the logic into specialized components, the PostgreSQL database supports persistence, and external services extend functionality with payments and email.
 
 ## Data Model
 Illustrates the database schema, including entities, relationships, and key attributes critical to data storage and integrity.
 <img width="1134" height="670" alt="image" src="https://github.com/user-attachments/assets/30f6676b-528c-4f02-951d-27429694e2d9" />
+
 
 ## Mockups
 UI/UX mockups that reflect the system's design and user interaction flow.
