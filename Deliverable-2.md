@@ -21,7 +21,7 @@ The diagram reflects a modular architecture, where the mobile app acts as the ma
 ## Data Model
 Illustrates the database schema, including entities, relationships, and key attributes critical to data storage and integrity.
 <img width="1183" height="495" alt="image" src="https://github.com/user-attachments/assets/8f6fdc97-0a18-4422-8fb3-6e0dd5d9e2fd" />
-
+The database model clearly organizes the system's key entities and relationships, ensuring integrity, scalability, and efficient information management to support the platform's core functions.
 
 ## Mockups
 UI/UX mockups that reflect the system's design and user interaction flow.
